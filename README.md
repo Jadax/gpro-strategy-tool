@@ -23,7 +23,7 @@ _(add 2–4 screenshots here)_
 
 The tool is distributed privately as a licensed Tampermonkey userscript.
 
-- Contact: _(your GPRO forum / Discord / email / contact link here)_
+- Contact: message **Tushant Sharma** on the [GPRO forum](https://forum.gpro.net/) (or open an issue on this repository) to request access.
 - A license key gives you a personal install link and automatic updates.
 
 Please do not share your install link or license key — keys are personal and can be revoked.
